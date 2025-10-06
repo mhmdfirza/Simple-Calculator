@@ -1,0 +1,82 @@
+@import url(https://gist.githubusercontent.com/mfd/614e2e80a22b878bde63cb471cbe677e/raw/4996edf5eb9aea434e0cbdc81923fb110a29d060/sanfrancisco-font.css
+);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'sf pro text', sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #192837, #910230);
+}
+
+.calculator{
+    border: 1px solid #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    background-color: transparent;
+    box-shadow: 0px 3px 15px rgba(113,115,119,0.5);
+}
+
+input{
+    width: 320px;
+    border: none;
+    padding: 24px;
+    margin: 10px;
+    background-color: transparent;
+    box-shadow: 0px 3px 0px rgba(88,88,88,0.5);
+    font-size: 40px;
+    text-align: right;
+    cursor: pointer;
+    border:0.005em solid #ffffff;
+    border-radius: 16px;
+    color: #ffffffff;
+}
+
+input::placeholder{
+    color: #ffffffff
+}
+
+button{
+    border: none;
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: -3px 3px 4px rgba(88,88,88,0.5);
+    background-color: #f2f2f2;
+    color: white;
+    border-radius: 50%;
+    background: transparent;
+}
+
+button:hover{
+    background-color: #e6e6e6;
+}   
+
+.equals{
+    background-color: orange;
+    color: white;
+}
+
+.equals:hover{
+    background-color: #ff9900;
+}
+
+.operator{
+    background-color: transparent;
+    color:orange
+}
+
+.operator:hover{
+    color: rgb(202, 89, 13);
+    background-color: transparent;
+}
